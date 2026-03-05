@@ -1,5 +1,8 @@
-import { createSimpleRestDataProvider } from "@refinedev/rest/simple-rest";
-import { API_URL } from "./constants";
-export const { dataProvider, kyInstance } = createSimpleRestDataProvider({
-  apiURL: API_URL,
-});
+import { DataProvider } from "@refinedev/core";
+
+
+export const dataProvider: DataProvider={
+  getList :async <TData extends BaseRecord= BaseRecord>({resource}:
+    GetListParams)
+  )
+}
